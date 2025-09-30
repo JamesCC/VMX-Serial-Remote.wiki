@@ -27,6 +27,7 @@ The Android Application features:
 
 <p align="center">
   <img height="480" alt="4inchMainDual" src="https://github.com/user-attachments/assets/d0f2aab0-2f77-4793-af70-893e8e5aeaa4" />
+  &nbsp;&nbsp;&nbsp;
   <img height="480" alt="10inchMain" src="https://github.com/user-attachments/assets/ad5967ca-cffc-420e-b3a7-328eb86ce718" />
 </p>
 
@@ -45,7 +46,7 @@ A simple install which does involve a few stages.  Easy to use, and a good range
 Multiple devices running the app can control the mixer (e.g. Musicians). Communication speed is FAST (due to accelerations done in the script).
 
 <p align="center">
-  <img width="584" height="523" alt="vmxproxy_connections" src="https://github.com/user-attachments/assets/dde97da7-d105-4b42-88fb-e97eb7563567" />
+  <img height="480" alt="VMX Proxy Connections" src="https://github.com/user-attachments/assets/dde97da7-d105-4b42-88fb-e97eb7563567" />
 </p>
 
 # Connect via Bluetooth
@@ -60,5 +61,9 @@ Requirements:
 Once set-up, it is less wires, but has limited range (often 100m quoted range is more like 15m).
 Has the disadvantage of being 1:1 meaning only one device can control the mixer.  Communication speed is medium.
 
-![JamesCC-140104-182534](https://github.com/user-attachments/assets/0f296215-b57e-4ede-ae63-8f13b690eac3)
+<p align="center">
+  <img height="200" alt="BT-232B-E" src="https://github.com/user-attachments/assets/c4f5545a-52df-46bc-88a3-ad697aec4b58" />
+  &nbsp;&nbsp;&nbsp;
+  <img height="200" alt="HC-06" src="https://github.com/user-attachments/assets/0f296215-b57e-4ede-ae63-8f13b690eac3" />
+</p>
 
