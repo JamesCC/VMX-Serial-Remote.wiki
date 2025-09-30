@@ -1,1 +1,134 @@
-Shortly to be populated
+Click for the [FAQ / How To...](#how-do-i) or follow the user guide below.
+
+# User Guide
+
+<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/5956aa9f-83be-4083-b75e-f03d5bf2eb4f"/> Use the triple vertical dots to access the menu.
+
+In settings you can configure your connection whether you are using Bluetooth or VMX Proxy (WiFi).
+
+If you chosen auto connect in the settings, it will connect automatically.  Otherwise, choose connect to start the connection.
+Once a successful connection is made the Input list will populate.
+<br clear="left"/><hr>
+
+<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/bf27be65-211d-414a-ace5-27bdc98ea68e" />
+Use the Refresh Icon to update all the inputs to show the current state of the Mixer.
+The Settings Menu has an auto-update option to automatically refresh every 30 seconds.
+<br clear="left"/><hr>
+
+<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/5d2663a6-24b2-4061-8931-5d33ec631811" />
+The pull down menu at the top left lets you choose the output of the displayed mix of inputs.
+
+MAIN is the master output feed to the "house" speakers, but you can also select AUX feeds typically used for Foldback speakers on stage.
+<br clear="left"/><hr>
+
+<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/df9d0581-28f7-4e05-83c3-5cacf0c035f6" />
+MUTE will turn off a channel, preventing it going to any output.
+
+LIVE means the channel is able to be output depending on the fader level.
+<br clear="left"/><hr>
+
+<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/51a14aa6-dec6-4684-b794-fe74cdb0d484" />
+If the text is grey and the LIVE faders are white, then the faders are locked.
+
+The MUTE buttons are still available.
+
+If you press and hold the middle of the screen when the faders are locked, then you can unlock them, and the text turns bright white, and the LIVE faders turn blue.  It is possible to disable this feature for certain users when using VMXProxy.
+<br clear="left"/><hr>
+
+<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/65a50f1d-312a-43a3-9549-3848e7c009f0" />
+Press the left of the Fader to reduce its volume.
+<br clear="left"/><hr>
+
+<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/86751b74-50ab-465a-bb4e-bf74746290d5" />
+Press the right of the Fader to increase its volume.  
+
+Press and hold the middle of the screen to lock the faders again.
+<br clear="left"/><hr>
+
+<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/781792fa-893a-402a-ba36-3930ef9d87c4" />
+To access the detailed "Input Adjustment" page, press the dB figure.  
+
+It is possible to disable this feature for certain users when using VMXProxy.
+<br clear="left"/><hr>
+
+<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/f47a5026-2eeb-49da-b8cf-6f7fffcbbe76" />
+The "Input Adjustment Page" will let you set the master fader level quickly by offering 4 buttons to set the fader to OFF, background volume (-20dB), normal volume (0dB), and max (+10dB). 
+
+Alternatively, you can just press and slide your finger to the correct level.  The volume will adjust when you release your finger from the screen. 
+
+You can also control the inputs fader for a given AUX output.  You choose which AUX output you affect by clicking the number at the right.
+<br clear="left"/><hr>
+
+<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/b6ab0cb1-6ac8-4929-af96-b73ddb805295" />
+Click the "Lock" toggle button to enable the bottom panel.  
+
+These are guarded to prevent them being accidentally adjusted.  When the lock is off, the panel will be enabled for adjustment.
+<br clear="left"/><hr>
+
+<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/e85aaae1-fbc0-4afe-ae57-fc596a8914c6" />
+The bottom panel, lets you adjust the gain, Pad, Phase, EQ and Phantom Power.
+
+Adjusting Phantom Power will cause loud Pops - so use the MUTE/LIVE button at the top right disable the input before you adjust this.
+<br clear="left"/><hr>
+
+
+# How do I...
+
+## How do I try the app out without a Mixer?
+You can set up a simulation to try the App out which can be run on a laptop or PC and pretends to be a Mixer.  You should be able to use all the features of the application.
+
+## How do I refresh the screen with the current mixer settings?
+At the top right of the Main Screen there is an circular arrow icon with a dot in it. Clicking this will refresh the screen with the current mixer settings. Note there is a control in the settings menu to allow automatic refresh of the app every 30 seconds.
+
+## How do I select Monitor Outputs?
+At the top left of the Main Screen there is a pull down menu where you will be able to select the relevant AUX output.
+
+## How do I change the Fader settings on the Main Screen?
+By default the faders will be locked to prevent you accidentally adjusting them.  Press and hold the area of the screen where the fader level are shown, the text will turn brighter and the fader levels blue (from grey).  Adjust the levels downward by tapping at the left end of the fader level indicator, and adjust upward by tapping at the right of the fader level indicator.  This is assuming VMXProxy has not been configured to disallow you access (see below).
+
+## How do I access Phantom Power settings, Gain, Padding, etc?
+Press the number (deciBel) at the right of the screen for the corresponding input.  This will take you to the Input Adjustment Screen.  This is assuming VMXProxy has not been configured to disallow you access (see below).
+
+## How do I mute just one output?
+Unfortunately you cannot do this on the App.  On future revisions we may consider offering master output level control (MAIN, AUX1, 2 ...), but in general you need to do this so infrequently it has not a high priority.
+
+## How do I adjust Filtering / Graphic Equaliser?
+Sadly you can't.  The mixer does not expose access to the filtering controls.  I really wanted this feature.
+
+## How do I adjust MTX output levels?
+This it not provided by the App.  MTX configuration is complicated, and would reduce the simplicity of the GUI.
+
+# Connection Issues
+## "Search for Server" option.
+This uses Network Discovery Protocols which sometimes are blocked by routers.  Connecting by specifying an IP address is likely to be more dependable.  DHCP is usually okay, as most modern routers assign an IP addresses derived from the source MAC address, so the IP address doesn't change even when restarting the router.
+
+## Dropped connections.
+If the App does not get a response after 2 attempts of issuing a command - it will drop the connection.  If you are likely to walk out of range, turn off the "Automatic Update" option in the settings, and then communication should only occur in response to a button press.
+
+## Putting the App in the background.
+The application will remain connected when the devices screen is off, or if you start another app.  It will automatically reconnect should the Android Operating System decide to sleep the application.
+ 
+## Closing the App.
+The application will close the connection when the back button is pressed from the Main Screen (or the user chooses Disconnect from the menu).  The settings menu offers a feature to automatically connect upon starting the application.
+
+# VMXProxy - Access Control
+
+## Do I need a passcode? (PIN)
+VMXProxy without a passcode list does not restrict user access at all.  You are solely reliant on the Wi-Fi access security.
+
+## "ERR:6 - Unknown Error (Passcode incorrect?)" Message.
+If you are connecting to VMXProxy then this is because the application's passcode does not match it's list of accepted passcodes.  This is setup in the Setting menu, and in VMXProxy's passcode list file.
+
+## Passcodes.
+From version 1.6 of the App - you must use a passcode (a series of numbers), letters & punctuation are no longer allowed.
+
+## Setting Access Restrictions
+Access Restrictions are set by the passcode list supplied to VMXProxy (see passcodes.txt file in the VMXProxy installation directory for more information).  
+
+You can limit access by:
+1. Stopping users getting into the Input Adjustment Screen (this is global - regardless of output setting)
+2. Disabling fader change on a specified AUX output from the Main Screen.  Note user can still access the Input Adjustment screen if this has not been disabled (option 1).
+3. Disabling fader change on the MAIN output from the Main Screen.  Note user can still access the Input Adjustment screen if this has not been disabled (option 1).
+4. Disabling the MUTE button on the Main Screen (visible on all outputs) - the button is only available if the user is allowed to change faders for the MAIN output on the Main Screen (option 3)
+
+Please note - Passcodes are sent in the clear over the network.  Their purpose is really only to identify users, and provide rudimentary protection against accidental connections.  I strongly advise limiting access your Wi-Fi network to users you can trust.
