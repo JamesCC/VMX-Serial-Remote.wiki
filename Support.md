@@ -2,7 +2,7 @@ Click for the [FAQ / How To...](#how-do-i) or follow the user guide below.
 
 # User Guide
 
-<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/5956aa9f-83be-4083-b75e-f03d5bf2eb4f"/> Use the triple vertical dots to access the menu.
+<img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/5956aa9f-83be-4083-b75e-f03d5bf2eb4f"/> Use the triple vertical dots to access the menu.
 
 In settings you can configure your connection whether you are using Bluetooth or VMX Proxy (WiFi).
 
@@ -10,24 +10,24 @@ If you chosen auto connect in the settings, it will connect automatically.  Othe
 Once a successful connection is made the Input list will populate.
 <br clear="left"/><hr>
 
-<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/bf27be65-211d-414a-ace5-27bdc98ea68e" />
+<img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/bf27be65-211d-414a-ace5-27bdc98ea68e" />
 Use the Refresh Icon to update all the inputs to show the current state of the Mixer.
 The Settings Menu has an auto-update option to automatically refresh every 30 seconds.
 <br clear="left"/><hr>
 
-<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/5d2663a6-24b2-4061-8931-5d33ec631811" />
+<img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/5d2663a6-24b2-4061-8931-5d33ec631811" />
 The pull down menu at the top left lets you choose the output of the displayed mix of inputs.
 
 MAIN is the master output feed to the "house" speakers, but you can also select AUX feeds typically used for Foldback speakers on stage.
 <br clear="left"/><hr>
 
-<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/df9d0581-28f7-4e05-83c3-5cacf0c035f6" />
+<img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/df9d0581-28f7-4e05-83c3-5cacf0c035f6" />
 MUTE will turn off a channel, preventing it going to any output.
 
 LIVE means the channel is able to be output depending on the fader level.
 <br clear="left"/><hr>
 
-<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/51a14aa6-dec6-4684-b794-fe74cdb0d484" />
+<img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/51a14aa6-dec6-4684-b794-fe74cdb0d484" />
 If the text is grey and the LIVE faders are white, then the faders are locked.
 
 The MUTE buttons are still available.
@@ -35,23 +35,23 @@ The MUTE buttons are still available.
 If you press and hold the middle of the screen when the faders are locked, then you can unlock them, and the text turns bright white, and the LIVE faders turn blue.  It is possible to disable this feature for certain users when using VMXProxy.
 <br clear="left"/><hr>
 
-<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/65a50f1d-312a-43a3-9549-3848e7c009f0" />
+<img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/65a50f1d-312a-43a3-9549-3848e7c009f0" />
 Press the left of the Fader to reduce its volume.
 <br clear="left"/><hr>
 
-<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/86751b74-50ab-465a-bb4e-bf74746290d5" />
+<img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/86751b74-50ab-465a-bb4e-bf74746290d5" />
 Press the right of the Fader to increase its volume.  
 
 Press and hold the middle of the screen to lock the faders again.
 <br clear="left"/><hr>
 
-<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/781792fa-893a-402a-ba36-3930ef9d87c4" />
+<img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/781792fa-893a-402a-ba36-3930ef9d87c4" />
 To access the detailed "Input Adjustment" page, press the dB figure.  
 
 It is possible to disable this feature for certain users when using VMXProxy.
 <br clear="left"/><hr>
 
-<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/f47a5026-2eeb-49da-b8cf-6f7fffcbbe76" />
+<img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/f47a5026-2eeb-49da-b8cf-6f7fffcbbe76" />
 The "Input Adjustment Page" will let you set the master fader level quickly by offering 4 buttons to set the fader to OFF, background volume (-20dB), normal volume (0dB), and max (+10dB). 
 
 Alternatively, you can just press and slide your finger to the correct level.  The volume will adjust when you release your finger from the screen. 
@@ -59,13 +59,13 @@ Alternatively, you can just press and slide your finger to the correct level.  T
 You can also control the inputs fader for a given AUX output.  You choose which AUX output you affect by clicking the number at the right.
 <br clear="left"/><hr>
 
-<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/b6ab0cb1-6ac8-4929-af96-b73ddb805295" />
+<img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/b6ab0cb1-6ac8-4929-af96-b73ddb805295" />
 Click the "Lock" toggle button to enable the bottom panel.  
 
 These are guarded to prevent them being accidentally adjusted.  When the lock is off, the panel will be enabled for adjustment.
 <br clear="left"/><hr>
 
-<img align="left" height="480" alt="Screenshot" src="https://github.com/user-attachments/assets/e85aaae1-fbc0-4afe-ae57-fc596a8914c6" />
+<img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/e85aaae1-fbc0-4afe-ae57-fc596a8914c6" />
 The bottom panel, lets you adjust the gain, Pad, Phase, EQ and Phantom Power.
 
 Adjusting Phantom Power will cause loud Pops - so use the MUTE/LIVE button at the top right disable the input before you adjust this.
