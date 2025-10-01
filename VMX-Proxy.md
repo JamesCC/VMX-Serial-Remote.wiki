@@ -37,8 +37,6 @@ For the curious, here is a diagram of what the VMX Proxy is doing:
 <img width="650" alt="ProtocolWithVMXProxy" src="https://github.com/user-attachments/assets/1104d07f-8031-4a0f-94dc-19ab051e2d7f" />
 <br clear="right">
 
-The commands follow a simple text format.  Command, response.  The mixer is always a client.
+The commands follow a simple text format.  Command, response.  The mixer is always a client.  More information can be found here [[V‐MIXER Serial Protocol|V‐MIXER-Serial-Protocol]]
 
-The original Roland V-MIXER RS-232C Protocol PDF is now hard to find on the web, but here is a copy: [V-Mixer_RS-232C_v21_e01.pdf](https://github.com/JamesCC/VMXProxyPy/blob/master/docs/V-Mixer_RS-232C_v21_e01.pdf)
-
-At the bottom of the App settings page there is a manual entry setting you can enable.  This allows you to type commands manually.  Note, the `stx` and `;` are added for you.
+At the bottom of the App settings page, there is a manual entry setting you can enable.  This allows you to type commands manually.  Note, the `stx` and `;` are added for you.
