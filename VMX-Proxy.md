@@ -20,6 +20,8 @@ The mixer is an expensive bit of kit, and it is not practical to do all your tes
 
 The simulator allows you to try out the App before setting up a V-Mixer and purchasing any other equipment.  It can be run on any PC on a home wireless network.  It is a selectable mode of VMX Proxy, and Android App knows no difference between the simulator and a real mixer.
 
+To use the simulator, you'll need to go to the App settings page and set the IP address, the default port should be correct (10000).  Assuming an unchanged passcodes.txt file, set the pincode to `9876` for unrestricted access, or `1234` for an example of restricting to only altering AUX settings.
+
 # Proxy Mode and Speeding up Commands
 
 VMX Proxy was created when it was observed that serial redirector applications were too slow for passing commands.  The long round-trip delay for commands and their responses over a network makes the experience very sluggish.
