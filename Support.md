@@ -111,7 +111,7 @@ Adjusting Phantom Power will cause loud Pops - so use the MUTE/LIVE button at th
 # How do I...
 
 ## How do I try the app out without a Mixer?
-You can set up a simulation to try the App out which can be run on a laptop or PC and pretends to be a Mixer.  You should be able to use all the features of the application.
+You can set up a simulation to try the App out which can be run on a laptop or PC and pretends to be a Mixer.  You should be able to use all the features of the application.  See [[VMX Proxy Simulator|VMX-Proxy#simulating-to-try-out-the-app]].
 
 ## How do I refresh the screen with the current mixer settings?
 At the top right of the Main Screen, there is a circular arrow icon with a dot in it. Clicking this will refresh the screen with the current mixer settings. Note there is a control in the settings menu to allow automatic refresh of the app every 30 seconds.
