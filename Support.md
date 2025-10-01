@@ -4,21 +4,21 @@ Click for the [FAQ / How To...](#how-do-i) or follow the user guide below.
 
 <img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/5956aa9f-83be-4083-b75e-f03d5bf2eb4f"/> Use the triple vertical dots to access the menu.
 
-In settings you can configure your connection whether you are using Bluetooth or VMX Proxy (WiFi).
+In settings, you can configure your connection whether you are using Bluetooth or VMX Proxy (WiFi).
 
-If you chosen auto connect in the settings, it will connect automatically.  Otherwise, choose connect to start the connection.
-Once a successful connection is made the Input list will populate.
+If you have chosen auto-connect in the settings, it will connect automatically.  Otherwise, select Connect to start the connection.
+Once a successful connection is made, the Input list will populate.
 <br clear="left"/><hr>
 
 <img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/bf27be65-211d-414a-ace5-27bdc98ea68e" />
 Use the Refresh Icon to update all the inputs to show the current state of the Mixer.
-The Settings Menu has an auto-update option to automatically refresh every 30 seconds.
+The Settings Menu has an auto-update option to refresh every 30 seconds automatically.
 <br clear="left"/><hr>
 
 <img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/5d2663a6-24b2-4061-8931-5d33ec631811" />
-The pull down menu at the top left lets you choose the output of the displayed mix of inputs.
+The pull-down menu at the top left lets you choose the output of the displayed mix of inputs.
 
-MAIN is the master output feed to the "house" speakers, but you can also select AUX feeds typically used for Foldback speakers on stage.
+MAIN is the master output feed to the "house" speakers, but you can also select AUX feeds, typically used for Foldback speakers on stage.
 <br clear="left"/><hr>
 
 <img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/df9d0581-28f7-4e05-83c3-5cacf0c035f6" />
@@ -32,11 +32,11 @@ If the text is grey and the LIVE faders are white, then the faders are locked.
 
 The MUTE buttons are still available.
 
-If you press and hold the middle of the screen when the faders are locked, then you can unlock them, and the text turns bright white, and the LIVE faders turn blue.  It is possible to disable this feature for certain users when using VMXProxy.
+If you press and hold the middle of the screen when the faders are locked, you can unlock them. The text then turns bright white, and the LIVE faders turn blue.  It is possible to disable this feature for certain users when using VMXProxy.
 <br clear="left"/><hr>
 
 <img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/65a50f1d-312a-43a3-9549-3848e7c009f0" />
-Press the left of the Fader to reduce its volume.
+Press the left side of the Fader to reduce its volume.
 <br clear="left"/><hr>
 
 <img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/86751b74-50ab-465a-bb4e-bf74746290d5" />
@@ -52,7 +52,7 @@ It is possible to disable this feature for certain users when using VMXProxy.
 <br clear="left"/><hr>
 
 <img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/f47a5026-2eeb-49da-b8cf-6f7fffcbbe76" />
-The "Input Adjustment Page" will let you set the master fader level quickly by offering 4 buttons to set the fader to OFF, background volume (-20dB), normal volume (0dB), and max (+10dB). 
+The "Input Adjustment Page" allows you to quickly set the master fader level by offering four buttons: OFF, background volume (-20dB), normal volume (0dB), and maximum (+10dB). 
 
 Alternatively, you can just press and slide your finger to the correct level.  The volume will adjust when you release your finger from the screen. 
 
@@ -69,6 +69,49 @@ These are guarded to prevent them being accidentally adjusted.  When the lock is
 The bottom panel, lets you adjust the gain, Pad, Phase, EQ and Phantom Power.
 
 Adjusting Phantom Power will cause loud Pops - so use the MUTE/LIVE button at the top right disable the input before you adjust this.
+<br clear="left"/><hr>
+
+
+# Settings and Preferences
+
+<img align="left" height="640" alt="Screenshot_20251001-114249" src="https://github.com/user-attachments/assets/f8174467-b7a9-45e6-91e8-4de9bfbb2a31" />
+
+## General Settings
+
+**VMixer Model** - choose which Roland V-Mixer model you have M200i, M300, M380, M400, M480.  This sets the number of channels.
+
+**Connection Mode** - Bluetooth, WiFi to Networked Serial Server (not recommended), WiFi to VMXProxy (recommended).
+
+**Automatically Connect** - connect at startup.
+
+**Auto Channel Update** - every 30 seconds, refresh the channel settings in case adjustments are made directly on the mixer.
+
+**Default to Main Output** - startup with the output channel adjustments affecting the MAIN (house) channel, rather than AUX channels.
+
+**Fader Lock** - lock the faders at startup, unlock by pressing and holding in the center of the screen.
+
+<br clear="left"/><hr>
+
+<img align="left" height="640" alt="Screenshot_20251001-114259" src="https://github.com/user-attachments/assets/f9193475-f1d0-43e3-ae1a-aacc5365f6bc" />
+
+## Network Settings
+
+**Search for Server** - tick to use Bonjour/nDNS to search for servers on the network (avoids entering a fixed IP).  Note, this can be blocked by firewalls and requires setting up on the device hosting the server.
+
+**Server IP Address** - provide a fixed IP for the VMXProxy if not searching for a server (or Networked Serial Server).
+
+**Server IP Port** - typically 10000.  Must match the VMXProxy server (or Network Serial Server).
+
+**Server Passcode Enabled** - enable passcode code access to the VMXProxy server (see `passwords.txt` to configure).  The server can support multiple passcodes to distinguish users.
+
+**Server Passcode** - passcode to use.
+
+## Debug / Advanced Features
+
+**Prevent access to Input Setting** - restrict app to only the channel overview screen.  This simplifies the interface, perhaps for a musician's control of their own mix.
+
+**Manual Command Entry** - enable text box entry of VMX Serial Protocol commands (note leading `<stx>`, and trailing `;` are added)
+
 <br clear="left"/><hr>
 
 
@@ -90,23 +133,23 @@ By default the faders will be locked to prevent you accidentally adjusting them.
 Press the number (deciBel) at the right of the screen for the corresponding input.  This will take you to the Input Adjustment Screen.  This is assuming VMXProxy has not been configured to disallow you access (see below).
 
 ## How do I mute just one output?
-Unfortunately you cannot do this on the App.  On future revisions we may consider offering master output level control (MAIN, AUX1, 2 ...), but in general you need to do this so infrequently it has not a high priority.
+Unfortunately, you cannot do this on the App.  For future revisions, we may consider offering master output level control (MAIN, AUX1, AUX2, etc.), but in general, this is not a high-priority task, as it is done so infrequently.
 
 ## How do I adjust Filtering / Graphic Equaliser?
-Sadly you can't.  The mixer does not expose access to the filtering controls.  I really wanted this feature.
+Sadly, you can't.  The mixer does not provide access to the filtering controls.  I really wanted this feature.
 
 ## How do I adjust MTX output levels?
-This it not provided by the App.  MTX configuration is complicated, and would reduce the simplicity of the GUI.
+This it not provided by the App.  MTX configuration is complicated and would reduce the simplicity of the GUI.
 
 # Connection Issues
 ## "Search for Server" option.
-This uses Network Discovery Protocols which sometimes are blocked by routers.  Connecting by specifying an IP address is likely to be more dependable.  DHCP is usually okay, as most modern routers assign an IP addresses derived from the source MAC address, so the IP address doesn't change even when restarting the router.
+This uses Network Discovery Protocols, which sometimes are blocked by routers.  Connecting by specifying an IP address is likely to be more dependable.  DHCP is usually okay, as most modern routers assign an IP addresses derived from the source MAC address, so the IP address doesn't change even when restarting the router.
 
 ## Dropped connections.
 If the App does not get a response after 2 attempts of issuing a command - it will drop the connection.  If you are likely to walk out of range, turn off the "Automatic Update" option in the settings, and then communication should only occur in response to a button press.
 
 ## Putting the App in the background.
-The application will remain connected when the devices screen is off, or if you start another app.  It will automatically reconnect should the Android Operating System decide to sleep the application.
+The application will remain connected when the device's screen is off, or if you start another app.  It will automatically reconnect should the Android Operating System decide to sleep the application.
  
 ## Closing the App.
 The application will close the connection when the back button is pressed from the Main Screen (or the user chooses Disconnect from the menu).  The settings menu offers a feature to automatically connect upon starting the application.
