@@ -74,8 +74,6 @@ Adjusting Phantom Power will cause loud Pops - so use the MUTE/LIVE button at th
 
 # Settings and Preferences
 
-<img align="left" height="640" alt="Screenshot_20251001-114249" src="https://github.com/user-attachments/assets/f8174467-b7a9-45e6-91e8-4de9bfbb2a31" />
-
 ## General Settings
 
 **VMixer Model** - choose which Roland V-Mixer model you have M200i, M300, M380, M400, M480.  This sets the number of channels.
@@ -90,10 +88,6 @@ Adjusting Phantom Power will cause loud Pops - so use the MUTE/LIVE button at th
 
 **Fader Lock** - lock the faders at startup, unlock by pressing and holding in the center of the screen.
 
-<br clear="left"/><hr>
-
-<img align="left" height="640" alt="Screenshot_20251001-114259" src="https://github.com/user-attachments/assets/f9193475-f1d0-43e3-ae1a-aacc5365f6bc" />
-
 ## Network Settings
 
 **Search for Server** - tick to use Bonjour/nDNS to search for servers on the network (avoids entering a fixed IP).  Note, this can be blocked by firewalls and requires setting up on the device hosting the server.
@@ -106,14 +100,13 @@ Adjusting Phantom Power will cause loud Pops - so use the MUTE/LIVE button at th
 
 **Server Passcode** - passcode to use.
 
-## Debug / Advanced Features
+## Debug / Advanced Settings
 
 **Prevent access to Input Setting** - restrict app to only the channel overview screen.  This simplifies the interface, perhaps for a musician's control of their own mix.
 
 **Manual Command Entry** - enable text box entry of VMX Serial Protocol commands (note leading `<stx>`, and trailing `;` are added)
 
-<br clear="left"/><hr>
-
+---
 
 # How do I...
 
