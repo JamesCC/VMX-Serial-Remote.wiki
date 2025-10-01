@@ -45,7 +45,7 @@ Requirements:
 - _VMX Serial Remote_ - Android App running on an Android phone or tablet
 - a [Raspberry Pi](http://www.raspberrypi.org/) or Laptop / PC on a WiFi Network
 - a [USB serial port adapter](https://www.google.com/search?q=rs232+to+usb)
-- The Python [VMX Proxy Script](https://github.com/JamesCC/VMXProxyPy) (free - open source)
+- The Python [[VMX Proxy|VMX Proxy]] script (free - open source)
 - [9pin Null Modem Lead](https://en.wikipedia.org/wiki/Null_modem)
 
 A simple install that involves a few stages.  Once set up, it is very easy to add new phones or tablets, and has a good range.  It can be configured as a service that is automatically started when the PC or Raspberry PI is turned on.
