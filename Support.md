@@ -32,7 +32,7 @@ If the text is grey and the LIVE faders are white, then the faders are locked.
 
 The MUTE buttons are still available.
 
-If you press and hold the middle of the screen when the faders are locked, you can unlock them. The text then turns bright white, and the LIVE faders turn blue.  It is possible to disable this feature for certain users when using VMXProxy.
+If you press and hold the middle of the screen when the faders are locked, you can unlock them. The text then turns bright white, and the LIVE faders turn blue.  It is possible to disable this feature for certain users when using VMX Proxy.
 <br clear="left"/><hr>
 
 <img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/65a50f1d-312a-43a3-9549-3848e7c009f0" />
@@ -48,7 +48,7 @@ Press and hold the middle of the screen to lock the faders again.
 <img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/781792fa-893a-402a-ba36-3930ef9d87c4" />
 To access the detailed "Input Adjustment" page, press the dB figure.  
 
-It is possible to disable this feature for certain users when using VMXProxy.
+It is possible to disable this feature for certain users when using VMX Proxy.
 <br clear="left"/><hr>
 
 <img align="left" height="240" alt="Screenshot" src="https://github.com/user-attachments/assets/f47a5026-2eeb-49da-b8cf-6f7fffcbbe76" />
@@ -80,7 +80,7 @@ Adjusting Phantom Power will cause loud Pops - so use the MUTE/LIVE button at th
 
 **VMixer Model** - choose which Roland V-Mixer model you have M200i, M300, M380, M400, M480.  This sets the number of channels.
 
-**Connection Mode** - Bluetooth, WiFi to Networked Serial Server (not recommended), WiFi to VMXProxy (recommended).
+**Connection Mode** - Bluetooth, WiFi to Networked Serial Server (not recommended), WiFi to VMX Proxy (recommended).
 
 **Automatically Connect** - connect at startup.
 
@@ -98,11 +98,11 @@ Adjusting Phantom Power will cause loud Pops - so use the MUTE/LIVE button at th
 
 **Search for Server** - tick to use Bonjour/nDNS to search for servers on the network (avoids entering a fixed IP).  Note, this can be blocked by firewalls and requires setting up on the device hosting the server.
 
-**Server IP Address** - provide a fixed IP for the VMXProxy if not searching for a server (or Networked Serial Server).
+**Server IP Address** - provide a fixed IP for the VMX Proxy if not searching for a server (or Networked Serial Server).
 
-**Server IP Port** - typically 10000.  Must match the VMXProxy server (or Network Serial Server).
+**Server IP Port** - typically 10000.  Must match the VMX Proxy server (or Network Serial Server).
 
-**Server Passcode Enabled** - enable passcode code access to the VMXProxy server (see `passwords.txt` to configure).  The server can support multiple passcodes to distinguish users.
+**Server Passcode Enabled** - enable passcode code access to the VMX Proxy server (see `passwords.txt` to configure).  The server can support multiple passcodes to distinguish users.
 
 **Server Passcode** - passcode to use.
 
@@ -121,29 +121,29 @@ Adjusting Phantom Power will cause loud Pops - so use the MUTE/LIVE button at th
 You can set up a simulation to try the App out which can be run on a laptop or PC and pretends to be a Mixer.  You should be able to use all the features of the application.
 
 ## How do I refresh the screen with the current mixer settings?
-At the top right of the Main Screen there is an circular arrow icon with a dot in it. Clicking this will refresh the screen with the current mixer settings. Note there is a control in the settings menu to allow automatic refresh of the app every 30 seconds.
+At the top right of the Main Screen, there is a circular arrow icon with a dot in it. Clicking this will refresh the screen with the current mixer settings. Note there is a control in the settings menu to allow automatic refresh of the app every 30 seconds.
 
 ## How do I select Monitor Outputs?
-At the top left of the Main Screen there is a pull down menu where you will be able to select the relevant AUX output.
+At the top left of the Main Screen, there is a pull-down menu where you will be able to select the relevant AUX output.
 
 ## How do I change the Fader settings on the Main Screen?
-By default the faders will be locked to prevent you accidentally adjusting them.  Press and hold the area of the screen where the fader level are shown, the text will turn brighter and the fader levels blue (from grey).  Adjust the levels downward by tapping at the left end of the fader level indicator, and adjust upward by tapping at the right of the fader level indicator.  This is assuming VMXProxy has not been configured to disallow you access (see below).
+By default, the faders are locked to prevent accidental adjustments.  Press and hold the area of the screen where the fader levels are shown, the text will turn brighter and the fader levels blue (from grey).  Adjust the levels downward by tapping at the left end of the fader level indicator, and adjust upward by tapping at the right of the fader level indicator.  This assumes that VMX Proxy has not been configured to deny you access (see below).
 
 ## How do I access Phantom Power settings, Gain, Padding, etc?
-Press the number (deciBel) at the right of the screen for the corresponding input.  This will take you to the Input Adjustment Screen.  This is assuming VMXProxy has not been configured to disallow you access (see below).
+Press the number (decibel) to the right of the screen for the corresponding input.  This will take you to the Input Adjustment Screen.  This assumes that VMXProxy has not been configured to deny you access (see below).
 
 ## How do I mute just one output?
-Unfortunately, you cannot do this on the App.  For future revisions, we may consider offering master output level control (MAIN, AUX1, AUX2, etc.), but in general, this is not a high-priority task, as it is done so infrequently.
+Unfortunately, you cannot do this on the App.  For future revisions, we may consider offering master output level control (MAIN, AUX1, AUX2, etc.). However, in general, this is not a high-priority task, as it is done infrequently.
 
 ## How do I adjust Filtering / Graphic Equaliser?
 Sadly, you can't.  The mixer does not provide access to the filtering controls.  I really wanted this feature.
 
 ## How do I adjust MTX output levels?
-This it not provided by the App.  MTX configuration is complicated and would reduce the simplicity of the GUI.
+This is not provided by the App.  MTX configuration is complicated and would reduce the simplicity of the GUI.
 
 # Connection Issues
 ## "Search for Server" option.
-This uses Network Discovery Protocols, which sometimes are blocked by routers.  Connecting by specifying an IP address is likely to be more dependable.  DHCP is usually okay, as most modern routers assign an IP addresses derived from the source MAC address, so the IP address doesn't change even when restarting the router.
+This uses Network Discovery Protocols, which are sometimes blocked by routers.  Connecting by specifying an IP address is likely to be more dependable.  DHCP is usually okay, as most modern routers assign an IP addresses derived from the source MAC address, so the IP address doesn't change even when restarting the router.
 
 ## Dropped connections.
 If the App does not get a response after 2 attempts of issuing a command - it will drop the connection.  If you are likely to walk out of range, turn off the "Automatic Update" option in the settings, and then communication should only occur in response to a button press.
@@ -154,24 +154,24 @@ The application will remain connected when the device's screen is off, or if you
 ## Closing the App.
 The application will close the connection when the back button is pressed from the Main Screen (or the user chooses Disconnect from the menu).  The settings menu offers a feature to automatically connect upon starting the application.
 
-# VMXProxy - Access Control
+# VMX Proxy - Access Control
 
 ## Do I need a passcode? (PIN)
-VMXProxy without a passcode list does not restrict user access at all.  You are solely reliant on the Wi-Fi access security.
+VMX Proxy without a passcode list does not restrict user access at all.  You are solely reliant on the Wi-Fi access security.
 
 ## "ERR:6 - Unknown Error (Passcode incorrect?)" Message.
-If you are connecting to VMXProxy then this is because the application's passcode does not match it's list of accepted passcodes.  This is setup in the Setting menu, and in VMXProxy's passcode list file.
+If you are connecting to VMX Proxy then this is because the application's passcode does not match its list of accepted passcodes.  This is set up in the Settings menu and in VMX Proxy's passcode list file.
 
 ## Passcodes.
 From version 1.6 of the App - you must use a passcode (a series of numbers), letters & punctuation are no longer allowed.
 
 ## Setting Access Restrictions
-Access Restrictions are set by the passcode list supplied to VMXProxy (see passcodes.txt file in the VMXProxy installation directory for more information).  
+Access Restrictions are set by the passcode list supplied to VMX Proxy (see passcodes.txt file in the VMX Proxy installation directory for more information).  
 
 You can limit access by:
-1. Stopping users getting into the Input Adjustment Screen (this is global - regardless of output setting)
-2. Disabling fader change on a specified AUX output from the Main Screen.  Note user can still access the Input Adjustment screen if this has not been disabled (option 1).
-3. Disabling fader change on the MAIN output from the Main Screen.  Note user can still access the Input Adjustment screen if this has not been disabled (option 1).
+1. Stopping users from getting into the Input Adjustment Screen (this is global - regardless of output setting)
+2. Disabling fader change on a specified AUX output from the Main Screen.  Note that the user can still access the Input Adjustment screen if this has not been disabled (option 1).
+3. Disabling fader change on the MAIN output from the Main Screen.  Note that the user can still access the Input Adjustment screen if this has not been disabled (option 1).
 4. Disabling the MUTE button on the Main Screen (visible on all outputs) - the button is only available if the user is allowed to change faders for the MAIN output on the Main Screen (option 3)
 
-Please note - Passcodes are sent in the clear over the network.  Their purpose is really only to identify users, and provide rudimentary protection against accidental connections.  I strongly advise limiting access your Wi-Fi network to users you can trust.
+Please note - Passcodes are sent in the clear over the network.  Their primary purpose is to identify groups of users and provide rudimentary protection against accidental connections.  I strongly advise limiting access to your Wi-Fi network to users you can trust.
